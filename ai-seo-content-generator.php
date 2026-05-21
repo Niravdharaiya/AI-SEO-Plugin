@@ -26,3 +26,4 @@ function ai_seo_content_generator_init() {
     AI_SEO_Admin::get_instance();
 }
 add_action( 'plugins_loaded', 'ai_seo_content_generator_init' );
+// close plugin
